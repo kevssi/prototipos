@@ -1,0 +1,91 @@
+/*
+  Variante B (A/B) — Login: estilo tipo Facebook / Meta (fondo #F0F2F5, azul #1877F2),
+  tarjeta más ancha y bordes redondeados amplios (hipótesis: confianza social / familiaridad).
+*/
+
+body[data-ab-variant="b"] {
+  background: #f0f2f5;
+}
+
+body[data-ab-variant="b"] .wrap {
+  max-width: 432px;
+  border-radius: 12px;
+  border: 1px solid #dddfe2;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08), 0 8px 16px rgba(0, 0, 0, 0.08);
+  padding: 1.25rem 1.5rem 1.75rem;
+}
+
+body[data-ab-variant="b"] .brand h1 {
+  font-weight: 700;
+  font-size: 1.5rem;
+  letter-spacing: -0.02em;
+}
+
+body[data-ab-variant="b"] .tabs {
+  border-bottom-color: #dddfe2;
+}
+
+body[data-ab-variant="b"] .tab.active {
+  border-bottom-color: #1877f2;
+  color: #1877f2;
+}
+
+body[data-ab-variant="b"] .tab-dim {
+  color: #8a8d91;
+}
+
+body[data-ab-variant="b"] .form input[type='email'],
+body[data-ab-variant="b"] .form input[type='password'],
+body[data-ab-variant="b"] .form input[type='text'] {
+  border-radius: 8px;
+  border-color: #dddfe2;
+  font-size: 1.02rem;
+  padding: 0.55rem 0.75rem;
+}
+
+body[data-ab-variant="b"] .form input:focus {
+  border-color: #1877f2;
+  box-shadow: 0 0 0 2px #e7f3ff;
+}
+
+body[data-ab-variant="b"] .btn-main {
+  background: #1877f2;
+  border-radius: 8px;
+  font-size: 1.05rem;
+  font-weight: 700;
+  padding: 0.65rem 0.75rem;
+}
+
+body[data-ab-variant="b"] .btn-main:hover {
+  background: #166fe5;
+}
+
+body[data-ab-variant="b"] .btn-secondary-muted {
+  background: #e4e6eb;
+  color: #050505;
+  border-color: transparent;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+body[data-ab-variant="b"] .btn-secondary-muted:hover {
+  background: #d8dadf;
+}
+
+body[data-ab-variant="b"] .link-inline {
+  color: #1877f2;
+}
+
+body[data-ab-variant="b"] .link-inline:hover {
+  color: #166fe5;
+}
+
+body[data-ab-variant="b"] .error {
+  color: #f02849;
+}
+
+body[data-ab-variant="b"] .btn-ghost {
+  border-radius: 8px;
+  border-color: #ccd0d5;
+  color: #606770;
+}

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login — Variante B (A/B)</title>
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./styles-ab-b.css">
+  <!-- INSERTAR SCRIPT DE CLARITY AQUÍ -->
+  <!-- Variante B: estilo Facebook/Meta, CTA “Continuar”, tarjeta más ancha -->
+</head>
+<body data-ab-variant="b">
+  <div class="wrap">
+    <header class="brand">
+      <div class="brand-row">
+        <img src="./assets/logo-cuenta.svg" width="56" height="56" alt="" class="brand-logo">
+        <h1>Conectá tu cuenta</h1>
+      </div>
+      <!-- Tabs poco diferenciados: registro parece secundario -->
+      <div class="tabs" role="tablist">
+        <button type="button" class="tab active" id="tab-login" data-panel="login" role="tab" aria-selected="true">
+          <img src="./assets/ico-lock.svg" width="16" height="16" alt="" class="tab-ico"> Iniciar sesión
+        </button>
+        <button type="button" class="tab tab-dim" id="tab-registro" data-panel="registro" role="tab" aria-selected="false">
+          <img src="./assets/ico-user.svg" width="16" height="16" alt="" class="tab-ico"> Registrarse
+        </button>
+      </div>
+    </header>
+
+    <!-- Panel login -->
+    <section id="panel-login" class="panel active" role="tabpanel" aria-labelledby="tab-login">
+      <form id="form-login" class="form" novalidate>
+        <label>
+          <span class="label-text">
+            <img src="./assets/ico-mail.svg" width="18" height="18" alt="" class="label-ico"> Correo
+          </span>
+          <input type="email" id="login-email" name="email" autocomplete="username" required>
+        </label>
+        <label>
+          <span class="label-text">
+            <img src="./assets/ico-lock.svg" width="18" height="18" alt="" class="label-ico"> Contraseña
+          </span>
+          <input type="password" id="login-pass" name="password" autocomplete="current-password" required>
+        </label>
+        <p id="login-error" class="error" role="alert" hidden></p>
+        <!-- Botón principal algo pequeño respecto al formulario -->
+        <button type="submit" id="btn-login" class="btn btn-main">
+          <img src="./assets/ico-lock.svg" width="18" height="18" alt="" class="btn-ico"> Acceder
+        </button>
+      </form>
+      <p class="fine-print confusing-link">
+        <button type="button" class="link-inline" data-switch="registro">¿No tenés cuenta? Creá una</button>
+      </p>
+    </section>
+
+    <!-- Panel registro -->
+    <section id="panel-registro" class="panel" role="tabpanel" aria-labelledby="tab-registro" hidden>
+      <form id="form-registro" class="form" novalidate>
+        <label>
+          <span class="label-text">
+            <img src="./assets/ico-user.svg" width="18" height="18" alt="" class="label-ico"> Nombre de usuario
+          </span>
+          <input type="text" id="reg-user" name="usuario" minlength="3" maxlength="24" autocomplete="nickname" required>
+        </label>
+        <label>
+          <span class="label-text">
+            <img src="./assets/ico-mail.svg" width="18" height="18" alt="" class="label-ico"> Correo
+          </span>
+          <input type="email" id="reg-email" name="email" autocomplete="email" required>
+        </label>
+        <label>
+          <span class="label-text">
+            <img src="./assets/ico-lock.svg" width="18" height="18" alt="" class="label-ico"> Contraseña (mín. 6, debe incluir número)
+          </span>
+          <input type="password" id="reg-pass" name="password" autocomplete="new-password" required>
+        </label>
+        <label class="checkbox-row">
+          <input type="checkbox" id="reg-terms" name="terms">
+          <span>Acepto términos (simulado)</span>
+        </label>
+        <p id="reg-error" class="error" role="alert" hidden></p>
+        <button type="submit" id="btn-registro" class="btn btn-secondary-muted">
+          <img src="./assets/ico-user.svg" width="18" height="18" alt="" class="btn-ico btn-ico--muted"> Crear cuenta
+        </button>
+      </form>
+      <p class="fine-print">
+        <button type="button" class="link-inline" data-switch="login">Ya tengo una cuenta</button>
+      </p>
+    </section>
+
+    <!-- Bienvenida -->
+    <section id="panel-bienvenida" class="panel panel-welcome" hidden>
+      <img src="./assets/ico-check.svg" width="56" height="56" alt="" class="welcome-badge">
+      <h2 id="welcome-title">Hola</h2>
+      <p id="welcome-msg">Ha iniciado sesión correctamente.</p>
+      <button type="button" id="btn-logout" class="btn btn-ghost">Cerrar sesión (demo)</button>
+    </section>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
